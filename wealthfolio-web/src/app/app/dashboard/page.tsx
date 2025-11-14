@@ -1,4 +1,8 @@
-export default function DashboardPage() {
+"use client";
+
+import withAuth from '@/components/withAuth';
+
+function DashboardPage() {
   return (
     <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
       {/* Main Column */}
@@ -76,3 +80,5 @@ export default function DashboardPage() {
     </div>
   );
 }
+
+export default withAuth(DashboardPage);
